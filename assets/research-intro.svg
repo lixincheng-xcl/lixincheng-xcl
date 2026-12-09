@@ -4,7 +4,6 @@
   <style>
     .handwriting { font: 700 56px Caveat, cursive; fill: #9166e4; }
     @media (prefers-color-scheme: dark) { .handwriting { fill: #bb97ff; } }
-    #still:target text { clip-path: none; }
     @media (prefers-reduced-motion: reduce) { .handwriting text { clip-path: none; } }
   </style>
   <defs>
@@ -38,7 +37,7 @@
       </rect>
     </clipPath>
   </defs>
-  <g class="handwriting" id="still">
+  <g class="handwriting">
     <text x="5" y="48" clip-path="url(#type-hello)">Hi, I’m Xincheng Li.</text>
     <text x="5" y="107" clip-path="url(#type-vessels)">I build models that trace retinal vessels.</text>
     <text x="5" y="166" clip-path="url(#type-language)">I study how AI links images and text.</text>
